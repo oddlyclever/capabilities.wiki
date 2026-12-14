@@ -50,7 +50,6 @@
 - **[Product Requirements](Requirements)**
 - **[Research](Research)**
 - **[Specifications](Specifications)**
-- **[Sundries Compose](Sundries-Compose)**
 - **[wallet](Wallet)**
 - **[wayfinder-cache](Wayfinder-Cache)**
 - **[wayfinder-frame](Wayfinder-Frame)**
